@@ -2,6 +2,14 @@
 
 Kindly is a calm, local-first progressive web app for sustainable food habits without calorie counting or shame. It offers daily intentions, customizable habits and in-app reminders, progress summaries, editable history, optional weekly weight tracking, and portable backups.
 
+## Try Kindly
+
+**[Open the live app](https://weight-loss-companion.vercel.app)**
+
+Scan this QR code with your phone to open Kindly:
+
+[![QR code for the Kindly app](public/kindly-qr.svg)](https://weight-loss-companion.vercel.app)
+
 ## Development
 
 ```bash
